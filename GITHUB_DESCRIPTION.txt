@@ -1,0 +1,70 @@
+GITHUB REPOSITORY DESCRIPTION
+==============================
+
+SHORT DESCRIPTION (for repository tagline, max 125 characters):
+A PHP-based student management system with grade tracking and PDF report generation.
+
+LONG DESCRIPTION (for About section):
+A comprehensive web-based student management system built with PHP and MySQL. This application enables administrators to securely manage student records, track academic grades in Mathematics and Computer Science, calculate GPA averages, and generate professional PDF reports. Features include user authentication, student profile management with photo uploads, automated admission status determination, and robust database integration.
+
+TOPICS/TAGS (choose all that apply):
+- php
+- student-management
+- mysql
+- pdf-generation
+- education
+- web-application
+- grades-management
+- fpdf
+
+KEY FEATURES TO HIGHLIGHT:
+✨ Secure user authentication with BCrypt password hashing
+📚 Complete student record management (Create, Read, Update, Delete)
+📊 Grade tracking and GPA calculation
+📄 Automated PDF report generation with FPDF
+🖼️  Student photo management
+✅ Automated admission status determination
+🔒 SQL injection prevention with PDO prepared statements
+🎨 Responsive user interface
+
+USAGE EXAMPLE TO INCLUDE:
+1. Login with admin credentials (default: admin/123456)
+2. Navigate to dashboard to manage student records
+3. Add/edit student information and grades
+4. Generate PDF reports for individual students
+5. System automatically calculates averages and admission status
+
+INSTALLATION SUMMARY:
+- Clone the repository
+- Copy to XAMPP htdocs
+- Start Apache and MySQL
+- Access via http://localhost/FSSM/Projet/
+- Login with default admin account
+
+TECHNOLOGY STACK:
+- PHP 7.4+
+- MySQL
+- HTML5 / CSS3
+- FPDF Library
+- PDO Database Abstraction
+
+IDEAL FOR:
+- Educational institutions
+- Small to medium schools
+- Grade management systems
+- PDF report generation learning
+- PHP development examples
+
+---
+
+OPTIONAL: README FILE SECTIONS TO INCLUDE:
+✓ Features
+✓ Tech Stack
+✓ Installation Instructions
+✓ Database Schema
+✓ Usage Guide
+✓ Key Classes Documentation
+✓ Configuration Guide
+✓ Security Considerations
+✓ Contributing Guidelines
+✓ License Information
